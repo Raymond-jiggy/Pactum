@@ -10,7 +10,7 @@
 -- Do not run this while a payment could still be pending; reconcile canonical
 -- chain state first.
 --
--- Only objects created by migration 015 are removed. Legacy tables, views,
+-- Only objects created by migration 019 are removed. Legacy tables, views,
 -- indexes, and the schema_migrations history are intentionally left intact.
 
 DROP VIEW IF EXISTS payment_pact_legacy_projection;

@@ -1,6 +1,6 @@
--- Migration 015: additive payment-domain schema baseline (PACT-020 / #399).
+-- Migration 019: additive payment-domain schema baseline (PACT-020 / #399).
 --
--- Forward-only. Historical migrations 001..014 are immutable and are not
+-- Forward-only. Historical migrations 001..018 are immutable and are not
 -- edited here. Every statement below is additive: new objects use the
 -- `payment_` prefix, do not alter or drop legacy tables, and use IF NOT EXISTS
 -- so a retried migration is idempotent. There is deliberately no foreign key
